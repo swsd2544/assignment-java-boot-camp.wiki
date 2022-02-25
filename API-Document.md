@@ -23,14 +23,14 @@ Responses:
 
 ---
 #### POST /api/auth/signin
-Body: 
+Body:   
 ```
 {
     "username": [username],
     "password": [password]
 }
 ```
-Responses:
+Responses:  
 ```
 200 OK 
 {
@@ -46,7 +46,7 @@ cookies['X-Access-Token'] = access_token
 
 ---
 #### POST /api/auth/signout
-Response: 
+Response:  
 ```
 200 OK 
 {
@@ -60,8 +60,8 @@ DELETE cookies['X-Access-Token']
 
 ### Product
 #### GET /api/product
-Authorization: Bearer
-Responses:
+Authorization: Bearer  
+Responses:  
 ```
 200 OK 
 [
@@ -79,8 +79,8 @@ Responses:
 
 ---
 #### GET /api/product/{id}
-Authorization: Bearer
-Responses:
+Authorization: Bearer  
+Responses:  
 ```
 200 OK 
 {
@@ -97,9 +97,9 @@ Responses:
 
 ---
 #### POST /api/product/
-Authorization: Bearer
-Role: ADMIN or MODERATOR
-Responses:
+Authorization: Bearer  
+Role: ADMIN or MODERATOR  
+Responses:  
 ```
 200 OK 
 {
