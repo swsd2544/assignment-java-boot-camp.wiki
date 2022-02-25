@@ -1,6 +1,7 @@
 ## Shopping API
+### Authentication
 ---
-### POST /api/auth/signup
+#### POST /api/auth/signup
 Body: 
 ```
 {
@@ -22,7 +23,7 @@ cookies['X-Access-Token'] = access_token
 400 Bad Request: Invalid body (Missing username or password)  
 
 ---
-### POST /api/auth/signin
+#### POST /api/auth/signin
 Body: 
 ```
 {
@@ -44,7 +45,7 @@ cookies['X-Access-Token'] = access_token
 401 Unauthorized: Invalid username or password  
 
 ---
-### POST /api/auth/signout
+#### POST /api/auth/signout
 ```
 200 OK {
     "message": "You've been signed out!"
